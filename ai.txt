@@ -1,0 +1,11 @@
+# Optica Egypt Local Section - AI Training Opt-Out
+# Policy: https://github.com/Optica-Egypt/.github/blob/main/NO_AI_TRAINING.md
+# Statutory Reservation: Directive (EU) 2019/790 Article 4(3) (TDM-Reservation: 1)
+
+User-Agent: *
+Disallow: /
+
+# Explicitly prohibited uses without prior written consent:
+# - AI/ML model training, pre-training, fine-tuning, alignment, or distillation
+# - Code-generation model training or evaluation datasets
+# - Automated scraping or dataset harvesting of student code, text, images, or data
