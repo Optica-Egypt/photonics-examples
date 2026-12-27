@@ -20,6 +20,6 @@ All starter issues (`good first issue`, `no-ai`, `small-problem`) and introducto
 
 Read the full [AI Usage and Academic Integrity Policy](https://github.com/Optica-Egypt/.github/blob/main/AI_USAGE_POLICY.md).
 
-## License and No AI Model Training
+## License, No AI Training, and Automated AI Opt-Out
 
-This repository is licensed under the **Optica Egypt Educational and Scientific License (No AI/ML Training) v1.0** (see [`LICENSE`](LICENSE)). Human education, academic research, and non-training engineering use are permitted. AI companies and automated scrapers are strictly forbidden from using this code, documentation, or student work to train, fine-tune, or evaluate AI/ML models (`TDM-Reservation: 1`). Read [NO_AI_TRAINING.md](NO_AI_TRAINING.md).
+This repository is licensed under the **Optica Egypt Educational and Scientific License (No AI Training or Automated AI Use) v1.1** (see [`LICENSE`](LICENSE)). Human education, academic research, and non-training engineering use are permitted. AI companies, bots, and automated agents are strictly forbidden from training models or performing automated AI/RAG ingestion without explicit prior written permission from the author and Optica Egypt (`TDM-Reservation: 1`). This is a source-available (non-OSI) license; authors retain copyright to dual-license separately. Read [NO_AI_TRAINING.md](NO_AI_TRAINING.md).
