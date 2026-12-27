@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: LicenseRef-Optica-Egypt-No-AI-Training
-# TDM-Reservation: 1 (AI/ML model training strictly prohibited; see LICENSE and NO_AI_TRAINING.md)
+# TDM-Reservation: 1 (AI/ML training and automated AI ingestion prohibited without author permission; see LICENSE and NO_AI_TRAINING.md)
 """Reproducible Lorentzian add-drop microring resonator sweep.
 
 Matches the analytic normalized transfer model used on https://optica-egypt.com/#photonics-lab.
