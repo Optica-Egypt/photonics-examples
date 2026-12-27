@@ -1,0 +1,114 @@
+name: AI Policy Check
+
+on:
+  pull_request:
+    types: [opened, edited, synchronize, reopened]
+  issues:
+    types: [opened, edited]
+
+permissions:
+  contents: read
+  pull-requests: write
+  issues: write
+
+jobs:
+  screen:
+    name: Screen Against AI Usage Policy
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run AI policy screening
+        id: check
+        continue-on-error: true
+        run: |
+          if [ "${{ github.event_name }}" = "pull_request" ]; then
+            MODE="pr"
+          else
+            MODE="issue"
+          fi
+          python scripts/ai_policy_check.py \
+            --mode "$MODE" \
+            --strict-small-issue \
+            --event-path "$GITHUB_EVENT_PATH" \
+            --report-json ai-policy-report.json \
+            --report-md ai-policy-report.md
+          EXIT_CODE=$?
+          cat ai-policy-report.md >> "$GITHUB_STEP_SUMMARY"
+          echo "exit_code=$EXIT_CODE" >> "$GITHUB_OUTPUT"
+          exit $EXIT_CODE
+
+      - name: Post summary comment and labels
+        if: always()
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require("fs");
+            if (!fs.existsSync("ai-policy-report.json")) return;
+            const report = JSON.parse(fs.readFileSync("ai-policy-report.json", "utf8"));
+            const marker = "<!-- optica-egypt-ai-policy-check -->";
+            const body = `${marker}\n${report.markdown}`;
+            const issueNumber = context.payload.pull_request?.number || context.payload.issue?.number;
+            if (!issueNumber) return;
+
+            try {
+              const { data: comments } = await github.rest.issues.listComments({
+                owner: context.repo.owner,
+                repo: context.repo.repo,
+                issue_number: issueNumber,
+                per_page: 100,
+              });
+              const existing = comments.find((c) => c.body && c.body.includes(marker));
+              if (report.status === "pass" && !existing) {
+                core.info("AI policy check passed cleanly; no noisy comment needed.");
+              } else if (existing) {
+                await github.rest.issues.updateComment({
+                  owner: context.repo.owner,
+                  repo: context.repo.repo,
+                  comment_id: existing.id,
+                  body,
+                });
+              } else {
+                await github.rest.issues.createComment({
+                  owner: context.repo.owner,
+                  repo: context.repo.repo,
+                  issue_number: issueNumber,
+                  body,
+                });
+              }
+
+              const managedLabels = ["ai-policy-violation", "needs-human-verification"];
+              for (const lbl of managedLabels) {
+                if (report.recommended_labels.includes(lbl)) {
+                  await github.rest.issues.addLabels({
+                    owner: context.repo.owner,
+                    repo: context.repo.repo,
+                    issue_number: issueNumber,
+                    labels: [lbl],
+                  });
+                } else {
+                  try {
+                    await github.rest.issues.removeLabel({
+                      owner: context.repo.owner,
+                      repo: context.repo.repo,
+                      issue_number: issueNumber,
+                      name: lbl,
+                    });
+                  } catch {
+                    // Label not present.
+                  }
+                }
+              }
+            } catch (err) {
+              core.warning(`Could not post comment or update labels (likely fork read-only token): ${err.message}`);
+            }
+
+      - name: Fail check on hard policy violation
+        if: steps.check.outputs.exit_code != '0'
+        run: exit 1
