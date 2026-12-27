@@ -1,57 +1,86 @@
-Optica Egypt Educational and Scientific License (No AI/ML Training) v1.0
+Optica Egypt Educational and Scientific License (No AI Training or Automated AI Use) v1.1
 
 Copyright (c) 2026 Optica Egypt Local Section and respective contributors.
 
 Notice: This is a source-available educational and scientific license. It is NOT
 an OSI-approved open-source license because Section 2 strictly prohibits AI/ML
-model training and dataset harvesting.
+model training, dataset harvesting, and unauthorized automated AI ingestion or
+reuse without explicit prior written permission from the author.
 
 1. Permitted Human Educational, Academic, and Scientific Use
 
-Subject to compliance with Sections 2 and 3, permission is hereby granted, free
-of charge, to any natural person, student, educator, university, or researcher
-to view, clone, fork, study, execute, reproduce, modify, and redistribute this
-repository and its accompanying software, derivations, notebooks, figures, and
-documentation solely for human education, academic research, personal learning,
-and non-training engineering applications, provided that:
+Subject to compliance with Sections 2, 3, and 4, permission is hereby granted,
+free of charge, to any natural person, student, educator, university, or
+researcher to view, clone, fork, study, execute, reproduce, modify, and
+redistribute this repository and its accompanying software, derivations,
+notebooks, figures, and documentation solely for human education, academic
+research, personal learning, and non-training engineering applications,
+provided that:
 
   (a) This copyright notice, contributor attributions, and this entire license
-      (including Sections 2 and 3) are retained in all copies or substantial
-      portions of the material; and
+      (including Sections 2, 3, and 4) are retained in all copies or
+      substantial portions of the material; and
   (b) Modifications are clearly marked so they are not misrepresented as the
       original work of the section or prior contributors.
 
-2. Strict Prohibition on AI/ML Training and Dataset Scraping
+2. Strict Prohibition on AI/ML Training and Automated AI Use Without Permission
 
 No permission or license is granted to any AI company, commercial entity,
-research organization, data broker, or automated system to copy, scrape, crawl,
-harvest, ingest, or use this repository or any student contribution, code,
-derivation, dataset, notebook, figure, or documentation contained herein (in
-whole or in part, directly or indirectly) to:
+research organization, data broker, bot, indexer, or automated system to copy,
+scrape, crawl, harvest, embed, index, ingest, process, or use this repository
+or any student contribution, code, derivation, dataset, notebook, figure, or
+documentation contained herein (in whole or in part, directly or indirectly)
+without explicit, prior, written permission from BOTH the individual
+contributor/author AND Optica Egypt Local Section, including for:
 
-  (a) train, pre-train, fine-tune, align, reinforce, distill, validate,
-      evaluate, benchmark, or improve any artificial intelligence, machine
-      learning, neural network, large language model (LLM), code-generation
-      model, multimodal model, or generative system; or
-  (b) include any portion of this repository in any AI or machine learning
-      training corpus, evaluation set, or commercial scraping dataset;
+  (a) training, pre-training, fine-tuning, aligning, reinforcing, distilling,
+      validating, evaluating, benchmarking, or improving any artificial
+      intelligence, machine learning, neural network, large language model
+      (LLM), code-generation model, multimodal model, or generative system;
+  (b) automated ingestion, retrieval-augmented generation (RAG) indexing,
+      vector embedding, AI search synthesis, IDE/copilot context indexing, or
+      autonomous AI-agent processing or reuse without explicit user and author
+      consent; or
+  (c) inclusion in any AI/ML training corpus, evaluation benchmark, or
+      commercial scraping dataset.
 
-without the prior, explicit, written consent of Optica Egypt Local Section and
-the respective copyright holders.
+Public visibility of this repository on Git hosting services grants NO implied
+permission, license, or waiver for AI training or automated AI processing.
 
 3. Statutory Text and Data Mining (TDM) Rights Reservation
 
-Pursuant to Directive (EU) 2019/790 Article 4(3) and all equivalent statutory
-text and data mining opt-out frameworks worldwide, all rights to text and data
-mining and automated content ingestion for AI/ML training are expressly reserved
+Pursuant to Directive (EU) 2019/790 Article 4(3), Egyptian Intellectual Property
+Law No. 82 of 2002, the Berne Convention for the Protection of Literary and
+Artistic Works, and all equivalent statutory text and data mining opt-out
+frameworks worldwide, all rights to text and data mining and automated content
+ingestion for AI/ML training or automated AI reuse are expressly reserved
 (TDM-Reservation: 1). See:
 https://github.com/Optica-Egypt/.github/blob/main/NO_AI_TRAINING.md
 
-4. Contributor Ownership and No Warranty
+4. Automatic Termination and Consequences of Violation
 
-Individual contributors retain copyright in their own contributions and
-independent repositories. Nothing in this license requires transfer of
-repository ownership or unpublished research rights.
+Any prohibited AI training, dataset harvesting, or unauthorized automated AI
+ingestion or reuse immediately and automatically terminates all rights and
+permissions granted to the violator under this license.
+
+Unauthorized use constitutes copyright infringement and breach of license
+conditions, exposing the violator to all available legal and platform remedies,
+including formal takedown demands (such as DMCA and Git hosting notices),
+injunctive relief, deletion or purging of unauthorized copies, datasets, and
+vector embeddings where enforceable, statutory and actual damages under
+applicable Egyptian and international copyright law, and public notice of
+non-compliance.
+
+5. Contributor Ownership, License Trade-offs, and No Warranty
+
+Individual contributors retain copyright in their own original contributions
+and independent repositories. Because contributors retain copyright, each author
+remains free to separately dual-license their own original work under an OSI
+open-source license (such as MIT or Apache-2.0) when contributing directly to
+upstream OSI projects.
+
+This license is not OSI-approved open source and does not constitute formal
+legal counsel.
 
 THIS MATERIAL IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
 IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
