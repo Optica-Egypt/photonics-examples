@@ -1,14 +1,23 @@
-# Starter Good-First-Issue Prompts
+# Good First Contributions
 
-Create these five issues on `Optica-Egypt/photonics-examples` with labels `good first issue` and `help wanted`:
+Welcome! Pick an open `good first issue` on [`Optica-Egypt/photonics-examples`](https://github.com/Optica-Egypt/photonics-examples/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22), fork the repository, add your example under `examples/<topic>/`, include a short README with units and a verification check, and open a pull request.
 
-1. **Step-index fiber numerical aperture and acceptance angle (Python)**
-   Compute `NA`, critical angle, and maximum axial ray angle from core/cladding indices (`n1=1.48`, `n2=1.44`) and compare against the interactive fiber model on `optica-egypt.com/?model=optical-comm#research-explorer`.
-2. **Fabry-Perot laser cavity longitudinal modes (Python)**
-   Calculate mode spacing and resonant cavity lengths for modes `m=2..6` at `532 nm`, with unit tests checking `2L = m * lambda`.
-3. **Parameterized waveguide bend layout (gdsfactory + KLayout)**
-   Add a minimal script generating a single-mode silicon waveguide Euler bend, saving a GDS file preview image, and documenting `gdsfactory` version.
-4. **Silicon strip waveguide TE/TM mode solver (Femwell)**
-   Compute effective index vs waveguide width at `1550 nm` and check convergence against two mesh densities.
-5. **2D directional coupler power splitting (Meep FDTD)**
+## Active Starter Issues
+
+1. **Fabry-Perot cavity transmission spectrum (Python)**
+   Compute and verify the Airy transmission spectrum of a lossless symmetric Fabry-Perot cavity, checking peak transmission `T = 1`, free spectral range (FSR), and finesse against analytic formulas.
+2. **2x2 MMI coupler layout notebook (gdsfactory + KLayout)**
+   Build a parametric 2x2 multimode interference coupler using generic layers only (no proprietary foundry PDK files) and print port spacing, core width, and bend radius checks.
+3. **Step-index optical fiber V-number and mode cutoff calculator (Python)**
+   Calculate numerical aperture, normalized frequency (V-number), and single-mode cutoff wavelength, checking `V < 2.4048` on standard telecom parameters (for example 1550 nm).
+
+## Additional Vetted Starter Ideas
+
+Want to propose a new example? Open a **New Photonics Example Proposal** issue using the repository template.
+
+1. **Parameterized waveguide bend layout (gdsfactory + KLayout)**
+   Generate a single-mode silicon waveguide Euler bend, save a preview image, and document the `gdsfactory` version and minimum bend radius.
+2. **Silicon strip waveguide TE/TM mode solver (Femwell)**
+   Compute effective index versus waveguide width at `1550 nm` and check convergence across two mesh densities.
+3. **2D directional coupler power splitting (Meep FDTD)**
    Simulate coupling length for a symmetric 2D slab coupler and document resolution, PML thickness, and runtime.
