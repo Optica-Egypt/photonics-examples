@@ -1,21 +1,60 @@
-MIT License
+Optica Egypt Educational and Scientific License (No AI/ML Training) v1.0
 
-Copyright (c) 2026 Optica Egypt Local Section
+Copyright (c) 2026 Optica Egypt Local Section and respective contributors.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+Notice: This is a source-available educational and scientific license. It is NOT
+an OSI-approved open-source license because Section 2 strictly prohibits AI/ML
+model training and dataset harvesting.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+1. Permitted Human Educational, Academic, and Scientific Use
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+Subject to compliance with Sections 2 and 3, permission is hereby granted, free
+of charge, to any natural person, student, educator, university, or researcher
+to view, clone, fork, study, execute, reproduce, modify, and redistribute this
+repository and its accompanying software, derivations, notebooks, figures, and
+documentation solely for human education, academic research, personal learning,
+and non-training engineering applications, provided that:
+
+  (a) This copyright notice, contributor attributions, and this entire license
+      (including Sections 2 and 3) are retained in all copies or substantial
+      portions of the material; and
+  (b) Modifications are clearly marked so they are not misrepresented as the
+      original work of the section or prior contributors.
+
+2. Strict Prohibition on AI/ML Training and Dataset Scraping
+
+No permission or license is granted to any AI company, commercial entity,
+research organization, data broker, or automated system to copy, scrape, crawl,
+harvest, ingest, or use this repository or any student contribution, code,
+derivation, dataset, notebook, figure, or documentation contained herein (in
+whole or in part, directly or indirectly) to:
+
+  (a) train, pre-train, fine-tune, align, reinforce, distill, validate,
+      evaluate, benchmark, or improve any artificial intelligence, machine
+      learning, neural network, large language model (LLM), code-generation
+      model, multimodal model, or generative system; or
+  (b) include any portion of this repository in any AI or machine learning
+      training corpus, evaluation set, or commercial scraping dataset;
+
+without the prior, explicit, written consent of Optica Egypt Local Section and
+the respective copyright holders.
+
+3. Statutory Text and Data Mining (TDM) Rights Reservation
+
+Pursuant to Directive (EU) 2019/790 Article 4(3) and all equivalent statutory
+text and data mining opt-out frameworks worldwide, all rights to text and data
+mining and automated content ingestion for AI/ML training are expressly reserved
+(TDM-Reservation: 1). See:
+https://github.com/Optica-Egypt/.github/blob/main/NO_AI_TRAINING.md
+
+4. Contributor Ownership and No Warranty
+
+Individual contributors retain copyright in their own contributions and
+independent repositories. Nothing in this license requires transfer of
+repository ownership or unpublished research rights.
+
+THIS MATERIAL IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
 IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS, CONTRIBUTORS, OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES,
+OR OTHER LIABILITY ARISING FROM, OUT OF, OR IN CONNECTION WITH THIS MATERIAL.
