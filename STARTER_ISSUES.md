@@ -2,6 +2,10 @@
 
 Welcome! Pick an open `good first issue` on [`Optica-Egypt/photonics-examples`](https://github.com/Optica-Egypt/photonics-examples/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22), fork the repository, add your example under `examples/<topic>/`, include a short README with units and a verification check, and open a pull request.
 
+## Academic Integrity (No AI on Small Problems)
+
+Every active starter issue below carries the `no-ai` label. Do not use generative AI tools to write the code, derivation, tests, or pull request explanation. Automated screening (`AI Policy Check`) and human maintainer walkthroughs enforce the [AI Usage and Academic Integrity Policy](https://github.com/Optica-Egypt/.github/blob/main/AI_USAGE_POLICY.md).
+
 ## Active Starter Issues
 
 1. **Fabry-Perot cavity transmission spectrum (Python)**
